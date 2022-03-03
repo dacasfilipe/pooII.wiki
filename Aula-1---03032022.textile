@@ -27,3 +27,35 @@ public class Lampada {
 		}
 	
 }
+
+***
+//Código da Classe Abajour
+package revisaopoo;
+
+public class Abajour {//Esse é o emissor
+	//Declaração de atributos
+	Lampada luz;
+	String cor;
+	double peso;
+	boolean estaLigado;
+	
+	//Métodos da classe
+	void ligar() {
+		luz.acender();
+		estaLigado = true;
+	}
+	
+	void desligar() {
+		luz.apagar();
+		estaLigado = false;
+	}
+	
+	 boolean verificar() {
+		 //Esse método retorna a informação sobre o estado do abajour
+		 return estaLigado;
+	 }
+	 
+	 void trocaCor(String novaCor) {
+		 cor = novaCor;
+	 }
+}
